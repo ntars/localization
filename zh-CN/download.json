@@ -9,6 +9,7 @@
   "postDownloadActionExecutor.extensionPackAutoDeletion/status": "删除未使用的扩展中...",
   "postDownloadActionExecutor.pluginInstall/status": "安装插件中...",
   "postDownloadActionExecutor.pluginUninstall/status": "卸载插件中...",
+  "postDownloadActionExecutor.wslVendorLibInstallation/status": "正在 WSL 中安装...",
 
   "finalizing": "完成下载...（这可能需要几分钟）",
   "noOptions": "没有可用的兼容下载选项",
